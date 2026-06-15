@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**Jass-Bains/Jass-Bains** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Jasveer, an AI & Data Science student from India.
 
-Here are some ideas to get you started:
+Building things that think.
+Learning from things that don't.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into working systems, from transformer-based spam classifiers and sign language recognition to tools that transform messy data into domain-ready datasets.
+
+Currently exploring LLMs, Agentic AI, Computer Vision, and whatever catches my curiosity next.
+
+### Fun Facts
+
+• Gym sessions are where I solve half my problems
+
+• My bookshelf ranges from *The Courage to Be Disliked* and *The Psychology of Money* to *Diary of a Wimpy Kid*
+
+• Music is a non-negotiable part of my workflow
+
+• Some of my best project ideas arrive during late-night drives
+
+• Favorite anime: *Gintama*
+
+• I probably have more project ideas than free time
