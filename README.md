@@ -1,6 +1,6 @@
 # Hey there! 👋
 
-I'm Jasveer, an AI & Data Science student from India.
+I'm Jasveer, an AI & Data Science Engineer from India.
 
 Building things that think.
 Learning from things that don't.
